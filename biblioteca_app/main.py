@@ -1,7 +1,6 @@
 """ Punto de entrada principal del sistema de biblioteca.
 Demuestra el uso de constructores y destructores.
 """
-
 # Importamos nuestras clases
 from modelos.libro import Libro
 from servicios.biblioteca_service import BibliotecaService
@@ -111,7 +110,6 @@ def demostrar_ciclo_vida_completo():
     print(f"   Estado después de devolver: {mi_libro.estado}")
 
     # PASO 3: DESTRUCTOR se ejecutará automáticamente
-    # al terminar esta función
     print("\n✓ Fin de la función - El destructor se ejecutará ahora")
 
 def main():
@@ -127,23 +125,10 @@ def main():
     # Agregar libros al servicio
     servicio.agregar_libro(libro1)
     servicio.agregar_libro(libro2)
-    # Mostrar catálogo
-    servicio.mostrar_catalogo()
-    # Más demostraciones
-    demostrar_destructor_manual()
-    demostrar_destructor_automatico()
-    demostrar_ciclo_vida_completo()
 
     print("\n" + "=" * 60)
     print("FIN DEL PROGRAMA - Todos los destructores se ejecutarán")
     print("=" * 60)
-    print("\n⚠️  NOTA: Los destructores de los objetos restantes")
-    print("   se ejecutarán cuando Python limpie la memoria.")
-    print("   Esto puede verse en los mensajes finales.\n")
 
 if __name__ == "__main__":
-    # Ejecutar el programa principal
     main()
-
-    # Al terminar main(), todos los objetos locales
-    # serán eliminados y sus destructores se ejecutarán
