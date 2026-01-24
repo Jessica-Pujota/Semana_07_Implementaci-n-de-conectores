@@ -1,0 +1,14 @@
+=== REGISTRO DE PRÉSTAMOS ===
+Libro: Libro Local
+Autor: Autor Local
+ISBN: 999-888-777
+Año: 2023
+========================================
+
+
+=== RESUMEN FINAL ===
+Total préstamos realizados: 0
+Estado final: disponible
+Fecha de cierre: 2026-01-24 10:30
+========================================
+Archivo cerrado por destructor __del__

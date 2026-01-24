@@ -3,36 +3,10 @@
 class Libro:
     """
     Clase que representa un libro en la biblioteca.
-    Atributos:
-        isbn (str): Código único del libro
-        titulo (str): Título del libro
-        autor (str): Autor del libro
-        anio_publicacion (int): Año de publicación
-        estado (str): Estado actual (disponible/prestado)
-        archivo_log (str): Nombre del archivo de registro
     """
-
     def __init__(self, isbn: str, titulo: str, autor: str, anio_publicacion: int = 2023):
-        """
-        CONSTRUCTOR - Se ejecuta automáticamente al crear un nuevo objeto Libro.
-
-        Inicializa todos los atributos del libro y prepara recursos necesarios.
-
-        Args:
-            isbn (str): Código ISBN obligatorio (identificador único)
-            titulo (str): Título del libro obligatorio
-            autor (str): Autor del libro obligatorio
-            anio_publicacion (int): Año de publicación (opcional, por defecto 2023)
-
-        Raises:
-            ValueError: Si faltan datos obligatorios
-        """
-
-        # VALIDACIÓN: Verificamos que los datos obligatorios no estén vacíos
-        if not isbn or not titulo or not autor:
-            raise ValueError("ERROR: ISBN, título y autor son datos obligatorios")
-
-        print(f"\n[CONSTRUCTOR] Creando nuevo libro: '{titulo}'...")
+        """ CONSTRUCTOR - Se ejecuta automáticamente al crear un nuevo objeto Libro.
+        Inicializa todos los atributos del libro y prepara recursos necesarios."""
 
         # INICIALIZACIÓN DE ATRIBUTOS: Guardamos los datos del libro
         self.isbn = isbn  # Código único identificador
@@ -55,7 +29,7 @@ class Libro:
         print(f"[CONSTRUCTOR]   Archivo de log: {self.archivo_log}")
 
     def _crear_archivo_log(self):
-        """Método privado que crea el archivo de registro del libro."""
+        """ Método privado que crea el archivo de registro del libro. """
         try:
             # Creamos el archivo en modo escritura ('w')
             with open(self.archivo_log, 'w', encoding='utf-8') as archivo:
@@ -73,13 +47,10 @@ class Libro:
     def prestar(self, usuario: str) -> str:
         """
         Presta el libro a un usuario.
-
         Args:
             usuario (str): Nombre del usuario que solicita el préstamo
-
         Returns:
             str: Mensaje de confirmación
-
         Raises:
             ValueError: Si el libro no está disponible
         """
@@ -107,7 +78,6 @@ class Libro:
     def devolver(self) -> str:
         """
         Devuelve el libro a la biblioteca.
-
         Returns:
             str: Mensaje de confirmación
         """
@@ -177,12 +147,11 @@ class Libro:
         Returns:
             str: Información formateada del libro
         """
-        return f"📖 '{self.titulo}' - {self.autor} ({self.anio_publicacion})\n   ISBN: {self.isbn} | Estado: {self.estado} | Préstamos: {self.prestamos_count}"
+        return f" '{self.titulo}' - {self.autor} ({self.anio_publicacion})\n   ISBN: {self.isbn} | Estado: {self.estado} | Préstamos: {self.prestamos_count}"
 
     def __repr__(self) -> str:
         """
         Representación oficial del objeto (para depuración).
-
         Returns:
             str: Representación que puede usarse para recrear el objeto
         """

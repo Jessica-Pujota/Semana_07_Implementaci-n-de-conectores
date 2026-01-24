@@ -1,5 +1,4 @@
-"""
-Punto de entrada principal del sistema de biblioteca.
+""" Punto de entrada principal del sistema de biblioteca.
 Demuestra el uso de constructores y destructores.
 """
 
@@ -7,13 +6,11 @@ Demuestra el uso de constructores y destructores.
 from modelos.libro import Libro
 from servicios.biblioteca_service import BibliotecaService
 
-
 def demostrar_constructor():
     """Demuestra el uso del constructor __init__"""
     print("\n" + "=" * 60)
     print("DEMOSTRACIÓN 1: USO DEL CONSTRUCTOR __init__")
     print("=" * 60)
-
     print("\n1. Creando libros (se ejecuta __init__ automáticamente):")
     print("-" * 50)
 
@@ -44,7 +41,6 @@ def demostrar_constructor():
 
     return libro1, libro2
 
-
 def demostrar_destructor_manual():
     """Demuestra el uso manual del destructor __del__"""
     print("\n" + "=" * 60)
@@ -58,14 +54,12 @@ def demostrar_destructor_manual():
         autor="Autor de Prueba",
         anio_publicacion=2024
     )
-
     print(f"\n✓ Libro temporal creado: {libro_temp.titulo}")
     print("\nEjecutando 'del libro_temp'...")
 
     # Ejecutamos el destructor manualmente
     del libro_temp
     print("✓ Destructor ejecutado (ver mensajes arriba)")
-
 
 def demostrar_destructor_automatico():
     """Demuestra que el destructor se ejecuta automáticamente"""
@@ -89,7 +83,6 @@ def demostrar_destructor_automatico():
 
     funcion_temporal()
     print("\n✓ Función terminada - El destructor se ejecutó automáticamente")
-
 
 def demostrar_ciclo_vida_completo():
     """Demuestra el ciclo completo de vida de un objeto"""
@@ -121,7 +114,6 @@ def demostrar_ciclo_vida_completo():
     # al terminar esta función
     print("\n✓ Fin de la función - El destructor se ejecutará ahora")
 
-
 def main():
     """Función principal del programa"""
     print("=" * 60)
@@ -130,17 +122,13 @@ def main():
 
     # Crear servicio de biblioteca
     servicio = BibliotecaService()
-
     # Demostraciones
     libro1, libro2 = demostrar_constructor()
-
     # Agregar libros al servicio
     servicio.agregar_libro(libro1)
     servicio.agregar_libro(libro2)
-
     # Mostrar catálogo
     servicio.mostrar_catalogo()
-
     # Más demostraciones
     demostrar_destructor_manual()
     demostrar_destructor_automatico()
@@ -152,7 +140,6 @@ def main():
     print("\n⚠️  NOTA: Los destructores de los objetos restantes")
     print("   se ejecutarán cuando Python limpie la memoria.")
     print("   Esto puede verse en los mensajes finales.\n")
-
 
 if __name__ == "__main__":
     # Ejecutar el programa principal

@@ -1,19 +1,11 @@
-"""
-Módulo que contiene los servicios de la biblioteca.
-Gestiona las operaciones del sistema.
-"""
-
-
+""" Módulo que contiene los servicios de la biblioteca. Gestiona las operaciones del sistema."""
 class BibliotecaService:
     """
     Servicio que gestiona las operaciones de la biblioteca.
     """
-
     def __init__(self):
-        """
-        Constructor del servicio.
-        Inicializa la lista de libros disponibles.
-        """
+        """ Constructor del servicio. Inicializa la lista de libros disponibles."""
+
         print("\n[CONSTRUCTOR] Iniciando servicio de biblioteca...")
         self.libros = []  # Lista para almacenar libros
         print("[CONSTRUCTOR] ✓ Servicio de biblioteca listo")
@@ -21,7 +13,6 @@ class BibliotecaService:
     def agregar_libro(self, libro):
         """
         Agrega un libro a la biblioteca.
-
         Args:
             libro (Libro): Objeto libro a agregar
         """
@@ -31,10 +22,8 @@ class BibliotecaService:
     def buscar_libro(self, isbn: str):
         """
         Busca un libro por su ISBN.
-
         Args:
             isbn (str): Código ISBN del libro
-
         Returns:
             Libro: El libro encontrado o None
         """
@@ -53,10 +42,8 @@ class BibliotecaService:
         print("=" * 40)
 
     def __del__(self):
-        """
-        Destructor del servicio.
-        Limpia los recursos del servicio.
-        """
+        """ Destructor del servicio. Limpia los recursos del servicio."""
+
         print("\n[DESTRUCTOR] Cerrando servicio de biblioteca...")
         print(f"[DESTRUCTOR] ✓ Total libros en memoria: {len(self.libros)}")
         print("[DESTRUCTOR] ✓ Servicio cerrado")
