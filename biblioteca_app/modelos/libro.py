@@ -1,12 +1,7 @@
 """ Módulo que contiene la clase Libro. Representa un libro en el sistema de biblioteca."""
 
 class Libro:
-    """
-    Clase que representa un libro en la biblioteca.
-    """
     def __init__(self, isbn: str, titulo: str, autor: str, anio_publicacion: int = 2023):
-        """ CONSTRUCTOR - Se ejecuta automáticamente al crear un nuevo objeto Libro.
-        Inicializa todos los atributos del libro y prepara recursos necesarios."""
 
         # INICIALIZACIÓN DE ATRIBUTOS: Guardamos los datos del libro
         self.isbn = isbn  # Código único identificador

@@ -1,8 +1,5 @@
 """ Módulo que contiene los servicios de la biblioteca. Gestiona las operaciones del sistema."""
 class BibliotecaService:
-    """
-    Servicio que gestiona las operaciones de la biblioteca.
-    """
     def __init__(self):
         """ Constructor del servicio. Inicializa la lista de libros disponibles."""
 
