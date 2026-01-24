@@ -66,7 +66,6 @@ def demostrar_destructor_manual():
     del libro_temp
     print("✓ Destructor ejecutado (ver mensajes arriba)")
 
-
 def demostrar_destructor_automatico():
     """Demuestra que el destructor se ejecuta automáticamente"""
     print("\n" + "=" * 60)
@@ -152,7 +151,6 @@ def main():
     print("\n⚠️  NOTA: Los destructores de los objetos restantes")
     print("   se ejecutarán cuando Python limpie la memoria.")
     print("   Esto puede verse en los mensajes finales.\n")
-
 
 if __name__ == "__main__":
     # Ejecutar el programa principal
